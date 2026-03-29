@@ -1,0 +1,8 @@
+Flask
+flask-cors
+transformers
+torch
+torchvision
+torchaudio
+pyvi
+underthesea
